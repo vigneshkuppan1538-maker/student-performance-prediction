@@ -58,4 +58,4 @@ The included CSV is a **synthetic demonstration dataset** created for learning a
 6. Predict a score from user input.
 
 ## Author
-Add your name here.
+Vignesh.K
